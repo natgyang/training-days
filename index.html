@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Days</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>🏃 TRAINING DAYS</h2>
+    <p class="subtitle">Find out your event and training schedule!</p>
+
+    <div class="athletes" id="athletes-container">
+      <div class="athlete-row">
+        <span class="athlete-num">1</span>
+        <input type="text" placeholder="Athlete name..." value="Nala">
+      </div>
+      <div class="athlete-row">
+        <span class="athlete-num">2</span>
+        <input type="text" placeholder="Athlete name..." value="Warren">
+      </div>
+    </div>
+
+    <button class="submit" onclick="generateSchedule()">GENERATE SCHEDULE</button>
+    <div class="results" id="results"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
